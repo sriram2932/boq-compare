@@ -1,0 +1,671 @@
+{
+  "bidders": [
+    "Apex Builders",
+    "Beacon Construction",
+    "Crestline Contractors"
+  ],
+  "threshold": 0.25,
+  "totals": {
+    "Apex Builders": 1344050.0,
+    "Beacon Construction": 1351128.7,
+    "Crestline Contractors": 1537587.9
+  },
+  "ranking": [
+    "Apex Builders",
+    "Beacon Construction",
+    "Crestline Contractors"
+  ],
+  "like_for_like_totals": {
+    "Apex Builders": 1311750.0,
+    "Beacon Construction": 1279014.7,
+    "Crestline Contractors": 1429061.9
+  },
+  "like_for_like_ranking": [
+    "Beacon Construction",
+    "Apex Builders",
+    "Crestline Contractors"
+  ],
+  "trade_totals": {
+    "External works": {
+      "Apex Builders": 42300.0,
+      "Beacon Construction": 42525.0,
+      "Crestline Contractors": 42498.0
+    },
+    "Finishes": {
+      "Apex Builders": 253620.0,
+      "Beacon Construction": 295450.4,
+      "Crestline Contractors": 450174.4
+    },
+    "M&E": {
+      "Apex Builders": 183800.0,
+      "Beacon Construction": 184902.0,
+      "Crestline Contractors": 183516.0
+    },
+    "Preliminaries": {
+      "Apex Builders": 78600.0,
+      "Beacon Construction": 79140.0,
+      "Crestline Contractors": 78468.0
+    },
+    "Substructure": {
+      "Apex Builders": 173780.0,
+      "Beacon Construction": 152204.8,
+      "Crestline Contractors": 173847.0
+    },
+    "Superstructure": {
+      "Apex Builders": 611950.0,
+      "Beacon Construction": 596906.5,
+      "Crestline Contractors": 609084.5
+    }
+  },
+  "trade_rankings": {
+    "External works": [
+      "Apex Builders",
+      "Crestline Contractors",
+      "Beacon Construction"
+    ],
+    "Finishes": [
+      "Apex Builders",
+      "Beacon Construction",
+      "Crestline Contractors"
+    ],
+    "M&E": [
+      "Crestline Contractors",
+      "Apex Builders",
+      "Beacon Construction"
+    ],
+    "Preliminaries": [
+      "Crestline Contractors",
+      "Apex Builders",
+      "Beacon Construction"
+    ],
+    "Substructure": [
+      "Beacon Construction",
+      "Apex Builders",
+      "Crestline Contractors"
+    ],
+    "Superstructure": [
+      "Beacon Construction",
+      "Crestline Contractors",
+      "Apex Builders"
+    ]
+  },
+  "items": [
+    {
+      "description": "Precast concrete drain, 300mm",
+      "trade": "External works",
+      "unit": "m",
+      "quantities": {
+        "Apex Builders": 180.0,
+        "Beacon Construction": 180.0,
+        "Crestline Contractors": 180.0
+      },
+      "rates": {
+        "Apex Builders": 145.0,
+        "Beacon Construction": 143.55,
+        "Crestline Contractors": 147.9
+      },
+      "median_rate": 145.0,
+      "spread_pct": 3.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Turfing and landscaping",
+      "trade": "External works",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 900.0,
+        "Beacon Construction": 900.0,
+        "Crestline Contractors": 900.0
+      },
+      "rates": {
+        "Apex Builders": 18.0,
+        "Beacon Construction": 18.54,
+        "Crestline Contractors": 17.64
+      },
+      "median_rate": 18.0,
+      "spread_pct": 5.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Aluminium windows, sliding",
+      "trade": "Finishes",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 210.0,
+        "Beacon Construction": 210.0,
+        "Crestline Contractors": 210.0
+      },
+      "rates": {
+        "Apex Builders": null,
+        "Beacon Construction": 343.4,
+        "Crestline Contractors": 336.6
+      },
+      "median_rate": 340.0,
+      "spread_pct": 2.0,
+      "flags": {
+        "Apex Builders": "UNPRICED",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Cement sand screed, 50mm",
+      "trade": "Finishes",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 1450.0,
+        "Beacon Construction": 1450.0,
+        "Crestline Contractors": 1450.0
+      },
+      "rates": {
+        "Apex Builders": 28.0,
+        "Beacon Construction": 28.84,
+        "Crestline Contractors": 27.16
+      },
+      "median_rate": 28.0,
+      "spread_pct": 6.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Ceramic floor tiling, 600x600",
+      "trade": "Finishes",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 980.0,
+        "Beacon Construction": 980.0,
+        "Crestline Contractors": 980.0
+      },
+      "rates": {
+        "Apex Builders": 86.0,
+        "Beacon Construction": 87.72,
+        "Crestline Contractors": 209.84
+      },
+      "median_rate": 87.72,
+      "spread_pct": 141.2,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": "HIGH"
+      }
+    },
+    {
+      "description": "Paint, emulsion, 2 coats",
+      "trade": "Finishes",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 3400.0,
+        "Crestline Contractors": 3400.0
+      },
+      "rates": {
+        "Apex Builders": 9.5,
+        "Crestline Contractors": 9.4
+      },
+      "median_rate": 9.45,
+      "spread_pct": 1.1,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "MISSING",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Plaster, internal walls",
+      "trade": "Finishes",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 3200.0,
+        "Beacon Construction": 3200.0,
+        "Crestline Contractors": 3200.0
+      },
+      "rates": {
+        "Apex Builders": 22.0,
+        "Beacon Construction": 21.56,
+        "Crestline Contractors": 22.22
+      },
+      "median_rate": 22.0,
+      "spread_pct": 3.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Timber door, double leaf",
+      "trade": "Finishes",
+      "unit": "nr",
+      "quantities": {
+        "Crestline Contractors": 6.0
+      },
+      "rates": {
+        "Crestline Contractors": 980.0
+      },
+      "median_rate": null,
+      "spread_pct": null,
+      "flags": {
+        "Apex Builders": "MISSING",
+        "Beacon Construction": "MISSING"
+      }
+    },
+    {
+      "description": "Timber door, single leaf",
+      "trade": "Finishes",
+      "unit": "nr",
+      "quantities": {
+        "Apex Builders": 42.0,
+        "Beacon Construction": 42.0,
+        "Crestline Contractors": 42.0
+      },
+      "rates": {
+        "Apex Builders": 620.0,
+        "Beacon Construction": 632.4,
+        "Crestline Contractors": 607.6
+      },
+      "median_rate": 620.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Air conditioning, split units",
+      "trade": "M&E",
+      "unit": "nr",
+      "quantities": {
+        "Apex Builders": 24.0,
+        "Beacon Construction": 24.0,
+        "Crestline Contractors": 24.0
+      },
+      "rates": {
+        "Apex Builders": 2850.0,
+        "Beacon Construction": 2821.5,
+        "Crestline Contractors": 2935.5
+      },
+      "median_rate": 2850.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Electrical wiring, points",
+      "trade": "M&E",
+      "unit": "nr",
+      "quantities": {
+        "Apex Builders": 260.0,
+        "Beacon Construction": 260.0,
+        "Crestline Contractors": 260.0
+      },
+      "rates": {
+        "Apex Builders": 95.0,
+        "Beacon Construction": 96.9,
+        "Crestline Contractors": 95.0
+      },
+      "median_rate": 95.0,
+      "spread_pct": 2.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Fire alarm system",
+      "trade": "M&E",
+      "unit": "lot",
+      "quantities": {
+        "Apex Builders": 1.0,
+        "Beacon Construction": 1.0,
+        "Crestline Contractors": 1.0
+      },
+      "rates": {
+        "Apex Builders": 38500.0,
+        "Beacon Construction": 39270.0,
+        "Crestline Contractors": 37730.0
+      },
+      "median_rate": 38500.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Plumbing, sanitary fittings",
+      "trade": "M&E",
+      "unit": "nr",
+      "quantities": {
+        "Apex Builders": 36.0,
+        "Beacon Construction": 36.0,
+        "Crestline Contractors": 36.0
+      },
+      "rates": {
+        "Apex Builders": 1450.0,
+        "Beacon Construction": 1464.5,
+        "Crestline Contractors": 1406.5
+      },
+      "median_rate": 1450.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Site establishment and hoarding",
+      "trade": "Preliminaries",
+      "unit": "lot",
+      "quantities": {
+        "Apex Builders": 1.0,
+        "Beacon Construction": 1.0,
+        "Crestline Contractors": 1.0
+      },
+      "rates": {
+        "Apex Builders": 45000.0,
+        "Beacon Construction": 45900.0,
+        "Crestline Contractors": 44100.0
+      },
+      "median_rate": 45000.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Site safety and signage",
+      "trade": "Preliminaries",
+      "unit": "lot",
+      "quantities": {
+        "Apex Builders": 1.0,
+        "Beacon Construction": 1.0,
+        "Crestline Contractors": 1.0
+      },
+      "rates": {
+        "Apex Builders": 12000.0,
+        "Beacon Construction": 11640.0,
+        "Crestline Contractors": 12120.0
+      },
+      "median_rate": 12000.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Temporary water and power",
+      "trade": "Preliminaries",
+      "unit": "month",
+      "quantities": {
+        "Apex Builders": 12.0,
+        "Beacon Construction": 12.0,
+        "Crestline Contractors": 12.0
+      },
+      "rates": {
+        "Apex Builders": 1800.0,
+        "Beacon Construction": 1800.0,
+        "Crestline Contractors": 1854.0
+      },
+      "median_rate": 1800.0,
+      "spread_pct": 3.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Excavation, basement",
+      "trade": "Substructure",
+      "unit": "m3",
+      "quantities": {
+        "Apex Builders": 850.0,
+        "Beacon Construction": 850.0,
+        "Crestline Contractors": 850.0
+      },
+      "rates": {
+        "Apex Builders": 42.0,
+        "Beacon Construction": 43.68,
+        "Crestline Contractors": 41.58
+      },
+      "median_rate": 42.0,
+      "spread_pct": 5.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Grade 30 concrete, foundations",
+      "trade": "Substructure",
+      "unit": "m3",
+      "quantities": {
+        "Apex Builders": 320.0,
+        "Beacon Construction": 320.0,
+        "Crestline Contractors": 320.0
+      },
+      "rates": {
+        "Apex Builders": 168.0,
+        "Beacon Construction": 95.76,
+        "Crestline Contractors": 169.68
+      },
+      "median_rate": 168.0,
+      "spread_pct": 44.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "LOW",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Reinforcement bar, high yield, substructure",
+      "trade": "Substructure",
+      "unit": "tonne",
+      "quantities": {
+        "Apex Builders": 48.0,
+        "Beacon Construction": 48.0,
+        "Crestline Contractors": 48.0
+      },
+      "rates": {
+        "Apex Builders": 1250.0,
+        "Beacon Construction": 1262.5,
+        "Crestline Contractors": 1237.5
+      },
+      "median_rate": 1250.0,
+      "spread_pct": 2.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Waterproofing membrane, basement",
+      "trade": "Substructure",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 640.0,
+        "Beacon Construction": 640.0,
+        "Crestline Contractors": 640.0
+      },
+      "rates": {
+        "Apex Builders": 38.0,
+        "Beacon Construction": 37.24,
+        "Crestline Contractors": 38.76
+      },
+      "median_rate": 38.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Formwork, columns and beams",
+      "trade": "Superstructure",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 2900.0,
+        "Beacon Construction": 2900.0,
+        "Crestline Contractors": 2900.0
+      },
+      "rates": {
+        "Apex Builders": 46.0,
+        "Beacon Construction": 46.92,
+        "Crestline Contractors": 45.08
+      },
+      "median_rate": 46.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Grade 35 concrete, columns and beams",
+      "trade": "Superstructure",
+      "unit": "m3",
+      "quantities": {
+        "Apex Builders": 410.0,
+        "Beacon Construction": 410.0,
+        "Crestline Contractors": 410.0
+      },
+      "rates": {
+        "Apex Builders": 185.0,
+        "Beacon Construction": 190.55,
+        "Crestline Contractors": 179.45
+      },
+      "median_rate": 185.0,
+      "spread_pct": 6.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Precast concrete facade panels",
+      "trade": "Superstructure",
+      "unit": "m2",
+      "quantities": {
+        "Apex Builders": 780.0,
+        "Beacon Construction": 780.0,
+        "Crestline Contractors": 780.0
+      },
+      "rates": {
+        "Apex Builders": 320.0,
+        "Beacon Construction": 294.4,
+        "Crestline Contractors": 316.8
+      },
+      "median_rate": 316.8,
+      "spread_pct": 8.1,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Reinforcement bar, high yield, superstructure",
+      "trade": "Superstructure",
+      "unit": "tonne",
+      "quantities": {
+        "Apex Builders": 62.0,
+        "Beacon Construction": 62.0,
+        "Crestline Contractors": 62.0
+      },
+      "rates": {
+        "Apex Builders": 1250.0,
+        "Beacon Construction": 1237.5,
+        "Crestline Contractors": 1275.0
+      },
+      "median_rate": 1250.0,
+      "spread_pct": 3.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    },
+    {
+      "description": "Structural steel, roof frame",
+      "trade": "Superstructure",
+      "unit": "tonne",
+      "quantities": {
+        "Apex Builders": 18.0,
+        "Beacon Construction": 18.0,
+        "Crestline Contractors": 18.0
+      },
+      "rates": {
+        "Apex Builders": 4200.0,
+        "Beacon Construction": 4242.0,
+        "Crestline Contractors": 4368.0
+      },
+      "median_rate": 4242.0,
+      "spread_pct": 4.0,
+      "flags": {
+        "Apex Builders": "",
+        "Beacon Construction": "",
+        "Crestline Contractors": ""
+      }
+    }
+  ],
+  "outliers": [
+    {
+      "description": "Ceramic floor tiling, 600x600",
+      "bidder": "Crestline Contractors",
+      "rate": 209.84,
+      "deviation_pct": 139.2
+    },
+    {
+      "description": "Grade 30 concrete, foundations",
+      "bidder": "Beacon Construction",
+      "rate": 95.76,
+      "deviation_pct": -43.0
+    }
+  ],
+  "missing": [
+    {
+      "description": "Paint, emulsion, 2 coats",
+      "bidder": "Beacon Construction"
+    },
+    {
+      "description": "Timber door, double leaf",
+      "bidder": "Apex Builders"
+    },
+    {
+      "description": "Timber door, double leaf",
+      "bidder": "Beacon Construction"
+    }
+  ],
+  "unpriced": [
+    {
+      "description": "Aluminium windows, sliding",
+      "bidder": "Apex Builders"
+    }
+  ]
+}
