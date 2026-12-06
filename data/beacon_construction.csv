@@ -1,0 +1,24 @@
+Item,Trade,Description,Unit,Quantity,Rate,Amount
+P01,Preliminaries,Site establishment and hoarding,lot,1,45900.0,45900.0
+P02,Preliminaries,Temporary water and power,month,12,1800.0,21600.0
+P03,Preliminaries,Site safety and signage,lot,1,11640.0,11640.0
+S01,Substructure,"Excavation, basement",m3,850,43.68,37128.0
+S02,Substructure,"Grade 30 concrete, foundations",m3,320,95.76,30643.2
+S03,Substructure,"Reinforcement bar, high yield, substructure",tonne,48,1262.5,60600.0
+S04,Substructure,"Waterproofing membrane, basement",m2,640,37.24,23833.6
+F01,Superstructure,"Grade 35 concrete, columns and beams",m3,410,190.55,78125.5
+F02,Superstructure,"Reinforcement bar, high yield, superstructure",tonne,62,1237.5,76725.0
+F03,Superstructure,"Formwork, columns and beams",m2,2900,46.92,136068.0
+F04,Superstructure,Precast concrete facade panels,m2,780,294.4,229632.0
+F05,Superstructure,"Structural steel, roof frame",tonne,18,4242.0,76356.0
+N01,Finishes,"Cement sand screed, 50mm",m2,1450,28.84,41818.0
+N02,Finishes,"Ceramic floor tiling, 600x600",m2,980,87.72,85965.6
+N03,Finishes,"Plaster, internal walls",m2,3200,21.56,68992.0
+N05,Finishes,"Timber door, single leaf",nr,42,632.4,26560.8
+N06,Finishes,"Aluminium windows, sliding",m2,210,343.4,72114.0
+M01,M&E,"Electrical wiring, points",nr,260,96.9,25194.0
+M02,M&E,"Air conditioning, split units",nr,24,2821.5,67716.0
+M03,M&E,"Plumbing, sanitary fittings",nr,36,1464.5,52722.0
+M04,M&E,Fire alarm system,lot,1,39270.0,39270.0
+E01,External works,"Precast concrete drain, 300mm",m,180,143.55,25839.0
+E02,External works,Turfing and landscaping,m2,900,18.54,16686.0

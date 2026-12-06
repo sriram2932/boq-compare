@@ -1,0 +1,25 @@
+Item,Trade,Description,Unit,Quantity,Rate,Amount
+P01,Preliminaries,Site establishment and hoarding,lot,1,45000.0,45000.0
+P02,Preliminaries,Temporary water and power,month,12,1800.0,21600.0
+P03,Preliminaries,Site safety and signage,lot,1,12000.0,12000.0
+S01,Substructure,"Excavation, basement",m3,850,42.0,35700.0
+S02,Substructure,"Grade 30 concrete, foundations",m3,320,168.0,53760.0
+S03,Substructure,"Reinforcement bar, high yield, substructure",tonne,48,1250.0,60000.0
+S04,Substructure,"Waterproofing membrane, basement",m2,640,38.0,24320.0
+F01,Superstructure,"Grade 35 concrete, columns and beams",m3,410,185.0,75850.0
+F02,Superstructure,"Reinforcement bar, high yield, superstructure",tonne,62,1250.0,77500.0
+F03,Superstructure,"Formwork, columns and beams",m2,2900,46.0,133400.0
+F04,Superstructure,Precast concrete facade panels,m2,780,320.0,249600.0
+F05,Superstructure,"Structural steel, roof frame",tonne,18,4200.0,75600.0
+N01,Finishes,"Cement sand screed, 50mm",m2,1450,28.0,40600.0
+N02,Finishes,"Ceramic floor tiling, 600x600",m2,980,86.0,84280.0
+N03,Finishes,"Plaster, internal walls",m2,3200,22.0,70400.0
+N04,Finishes,"Paint, emulsion, 2 coats",m2,3400,9.5,32300.0
+N05,Finishes,"Timber door, single leaf",nr,42,620.0,26040.0
+N06,Finishes,"Aluminium windows, sliding",m2,210,,
+M01,M&E,"Electrical wiring, points",nr,260,95.0,24700.0
+M02,M&E,"Air conditioning, split units",nr,24,2850.0,68400.0
+M03,M&E,"Plumbing, sanitary fittings",nr,36,1450.0,52200.0
+M04,M&E,Fire alarm system,lot,1,38500.0,38500.0
+E01,External works,"Precast concrete drain, 300mm",m,180,145.0,26100.0
+E02,External works,Turfing and landscaping,m2,900,18.0,16200.0
